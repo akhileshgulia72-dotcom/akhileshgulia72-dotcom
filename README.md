@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Akhilesh Gulia 👋
 
-<!--
-**akhileshgulia72-dotcom/akhileshgulia72-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year B.Tech Computer Science student at J.C. Bose University, YMCA Faridabad, and a Flutter/Android developer who ships real apps.
 
-Here are some ideas to get you started:
+## What I've built
+- **Vice World: Gaming (GTA 6 Companion)** — fan companion app with news, countdown, maps and characters. **100K+ installs on Google Play.**
+- **Pixunora: AI Photo Enhancer** — AI photo enhancement app on Google Play.
+- **Reality Shift** — puzzle game published on Google Play.
+- **VoicePilot** — fully on-device Android voice assistant (Kotlin, zero internet permission).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+Flutter · Dart · Kotlin · Android · Firebase · REST APIs · Python · Git
+
+## Currently
+- Preparing for Google Summer of Code — interested in mobile, Flutter and developer-tooling projects.
+- Building CloutBridge Media, an influencer-marketing agency.
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/akhilesh-gulia-558aa7428/
